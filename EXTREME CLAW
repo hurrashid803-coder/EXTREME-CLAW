@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extreme Claw Esports | ফ্রি ফায়ার ই-স্পোর্টস</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #121212; color: #fff; }
+        header { background-color: #1f1f1f; padding: 20px; text-align: center; }
+        .logo { width: 100px; height: 100px; border-radius: 50%; }
+        nav a { color: #ff3e3e; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .container { padding: 40px 20px; max-width: 1200px; margin: auto; }
+        .grid { display: flex; flex-wrap: wrap; justify-content: space-between; }
+        .card { background-color: #1f1f1f; width: 30%; margin-bottom: 20px; padding: 20px; border-radius: 8px; text-align: center; }
+        footer { background-color: #111; padding: 20px; text-align: center; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="আপনার-লোগোর-লিঙ্ক.jpg" alt="Extreme Claw Esports লোগো" class="logo">
+    <h1>Extreme Claw Esports</h1>
+    <nav>
+        <a href="#home">হোম</a>
+        <a href="#strategy">স্ট্র্যাটেজি</a>
+        <a href="#players">খেলোয়াড়</a>
+        <a href="#achievements">অর্জন</a>
+    </nav>
+</header>
+
+<div class="container">
+    <section id="strategy">
+        <h2>আমাদের খেলার স্ট্র্যাটেজি</h2>
+        <p>আমরা যেকোনো ডমিনেশন খুব ভালোভাবে করতে পারি। আমাদের পুশ এবং আগ্রাসী কৌশল সরাসরি প্রয়োগ করার পাশাপাশি আমরা ঝুঁকির মুহূর্তেও নিজেদের সুরক্ষিত রাখতে পারি। সঠিক ম্যাপ রোটেশন এবং শক্তিশালী আইজিএলিংয়ের মাধ্যমে আমরা যেকোনো প্রতিপক্ষকে ডমিনেট করে নিজেদের শ্রেষ্ঠত্ব প্রমাণে সক্ষম।</p>
+    </section>
+
+    <section id="players">
+        <h2>আমাদের খেলোয়াড়বৃন্দ</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>EC Revox</h3>
+                <p>রোল: রাশার, ফার্স্ট রাশার ও আইজিএল</p>
+                <p>ইন-গেম নেম: EC Revox</p>
+            </div>
+            <div class="card">
+                <h3>EC Shadow 69</h3>
+                <p>রোল: সেকেন্ড রাশার ও সাপোর্টার</p>
+                <p>ইন-গেম নেম: EC Shadow 69</p>
+            </div>
+            <div class="card">
+                <h3>EC Akaza</h3>
+                <p>রোল: সাপোর্টার</p>
+                <p>ইন-গেম নেম: EC Akaza</p>
+            </div>
+            <div class="card">
+                <h3>EC. The Falcon</h3>
+                <p>রোল: স্নাইপার</p>
+                <p>ইন-গেম নেম: EC. The Falcon</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements">
+        <h2>আমাদের অর্জনসমূহ</h2>
+        <ul>
+            <li>FFWS ইন-গেম কোয়ালিফাই: ৩০তম স্থান</li>
+            <li>FFBD সিজন ২: ২৫তম স্থান</li>
+            <li>FFEC: ৪র্থ স্থান</li>
+            <li>FFMI MAI: ৮ম স্থান</li>
+        </ul>
+    </section>
+</div>
+
+<footer>
+    <p>© ২০২৩ Extreme Claw Esports। সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+</body>
+</html>
